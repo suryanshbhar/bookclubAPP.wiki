@@ -1,0 +1,1 @@
+We will use email/password scheme along with google login enability.
